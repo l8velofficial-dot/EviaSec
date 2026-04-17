@@ -1,4 +1,5 @@
 import { useState, useEffect } from 'react';
+import logo from './assets/LogoNobk.png';
 
 interface Control {
   id: string;
@@ -34,7 +35,7 @@ function App() {
     <div style={{ display: 'flex', height: '100vh', fontFamily: 'system-ui, sans-serif' }}>
       {/* Sidebar */}
       <aside style={{ width: '260px', background: '#1a1a1f', color: 'white', padding: '1.5rem 1rem' }}>
-        <h1>🔐 EviaSec</h1>
+        <img src={logo} alt="EviaSec" style={{ width: '180px', marginBottom: '0.5rem' }} />
         <p style={{ fontSize: '0.8rem', color: '#888' }}>ISO 27001 Compliance</p>
         <nav style={{ marginTop: '2rem' }}>
           <button onClick={() => setCurrentPage('dashboard')} style={navButtonStyle(currentPage === 'dashboard')}>
